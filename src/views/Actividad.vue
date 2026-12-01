@@ -16,78 +16,6 @@ export default {
     ActividadController,
   },
   data: () => ({
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: require('@/assets/actividad/imagen5.png'),
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
-    },
     cuestionario: {
       tema: 'Entorno de trabajo y arquitectura en WordPress',
       titulo: 'Cuestionario',
@@ -129,9 +57,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con WordPress como CMS de código abierto orientado a la gestión de contenidos digitales.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con WordPress como CMS de código abierto orientado a la gestión de contenidos digitales.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la definición y naturaleza técnica de WordPress.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la definición y naturaleza técnica de WordPress.',
         },
         {
           id: 2,
@@ -166,9 +94,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la generación dinámica de páginas a partir de datos y configuraciones almacenadas.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la generación dinámica de páginas a partir de datos y configuraciones almacenadas.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la diferencia entre web estática y web dinámica.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la diferencia entre web estática y web dinámica.',
         },
         {
           id: 3,
@@ -203,9 +131,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la separación entre diseño y contenido como base de la gestión moderna de la información.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la separación entre diseño y contenido como base de la gestión moderna de la información.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la estructura interna de WordPress y la reutilización del contenido.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la estructura interna de WordPress y la reutilización del contenido.',
         },
         {
           id: 4,
@@ -239,9 +167,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con WordPress.com como servicio administrado de publicación web.',
+            'Demuestra un adecuado dominio o de los conceptos relacionados con WordPress.com como servicio administrado de publicación web.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con las diferencias entre WordPress.com y WordPress.org.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con las diferencias entre WordPress.com y WordPress.org.',
         },
         {
           id: 5,
@@ -272,9 +200,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con WordPress.org como opción de mayor autonomía, flexibilidad y escalabilidad.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con WordPress.org como opción de mayor autonomía, flexibilidad y escalabilidad.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la pertinencia profesional de la versión autoalojada de WordPress.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la pertinencia profesional de la versión autoalojada de WordPress.',
         },
         {
           id: 6,
@@ -309,9 +237,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la instalación automática como mecanismo de despliegue rápido y eficiente.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la instalación automática como mecanismo de despliegue rápido y eficiente.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los autoinstaladores en servicios de alojamiento web.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con los autoinstaladores en servicios de alojamiento web.',
         },
         {
           id: 7,
@@ -342,9 +270,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con wp-config.php como archivo clave para la configuración de credenciales de base de datos.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con wp-config.php como archivo clave para la configuración de credenciales de base de datos.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los pasos de la instalación manual de WordPress.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con los pasos de la instalación manual de WordPress.',
         },
         {
           id: 8,
@@ -378,9 +306,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el servidor local como entorno de pruebas, aprendizaje y experimentación.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con el servidor local como entorno de pruebas, aprendizaje y experimentación.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con el uso de <i>localhost</i> en procesos formativos y de desarrollo.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con el uso de <i>localhost</i> en procesos formativos y de desarrollo.',
         },
         {
           id: 9,
@@ -414,9 +342,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la transferencia remota de archivos hacia el servidor de publicación.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la transferencia remota de archivos hacia el servidor de publicación.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la instalación manual en un servidor de internet.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la instalación manual en un servidor de internet.',
         },
         {
           id: 10,
@@ -450,9 +378,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el <i>front end</i> como espacio visible e interactivo para el visitante.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con el <i>front end</i> como espacio visible e interactivo para el visitante.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la diferencia funcional entre <i>front end</i> y <i>back end</i>.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la diferencia funcional entre <i>front end</i> y <i>back end</i>.',
         },
         {
           id: 11,
@@ -486,9 +414,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el <i>back end</i> como centro de gestión privada del sitio web.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con el <i>back end</i> como centro de gestión privada del sitio web.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con el entorno de trabajo administrativo de WordPress.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con el entorno de trabajo administrativo de WordPress.',
         },
         {
           id: 12,
@@ -523,9 +451,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el dashboard como panel de control gerencial del sitio web.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con el <i>dashboard</i> como panel de control gerencial del sitio web.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con el escritorio principal y sus <i>widgets</i> de información.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con el escritorio principal y sus <i>widgets</i> de información.',
         },
         {
           id: 13,
@@ -560,9 +488,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la barra de herramientas superior como recurso de eficiencia operativa.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la barra de herramientas superior como recurso de eficiencia operativa.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los atajos disponibles para el administrador del sitio.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con los atajos disponibles para el administrador del sitio.',
         },
         {
           id: 14,
@@ -593,9 +521,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la organización funcional del menú lateral de navegación en WordPress.',
+            'Demuestra un adecuado dominio o de los conceptos relacionados con la organización funcional del menú lateral de navegación en WordPress.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los bloques funcionales del menú lateral.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con los bloques funcionales del menú lateral.',
         },
         {
           id: 15,
@@ -607,7 +535,7 @@ export default {
             {
               id: 'a',
               texto:
-                'Porque permite que todas las personas tengan control total del sitio por igual.',
+                'Porque permite que todas las per S sonas tengan control total del sitio por igual.',
               esCorrecta: false,
             },
             {
@@ -630,9 +558,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la gestión de usuarios y roles como práctica de seguridad y orden estructural.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la gestión de usuarios y roles como práctica de seguridad y orden estructural.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la asignación de permisos dentro de WordPress.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la asignación de permisos dentro de WordPress.',
         },
         {
           id: 16,
@@ -663,14 +591,14 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con el rol de Colaborador dentro del flujo de revisión y publicación.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con el rol de Colaborador dentro del flujo de revisión y publicación.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los roles predeterminados de WordPress y sus capacidades.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con los roles predeterminados de WordPress y sus capacidades.',
         },
         {
           id: 17,
           texto:
-            '¿Qué ajuste inicial favorece directamente la accesibilidad y el posicionamiento al generar URLs legibles por humanos y buscadores?',
+            '¿Qué ajuste inicial favorece directamente la accesibilidad y el posicionamiento al generar URL legibles por humanos y buscadores?',
           imagen: require('@/assets/actividad/imagen7.png'),
           barajarRespuestas: true,
           opciones: [
@@ -698,9 +626,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con los enlaces permanentes accesibles y legibles en WordPress.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con los enlaces permanentes accesibles y legibles en WordPress.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los ajustes iniciales del sistema y las URLs amigables.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con los ajustes iniciales del sistema y las URL amigables.',
         },
         {
           id: 18,
@@ -735,9 +663,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la organización taxonómica del contenido en WordPress.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la organización taxonómica del contenido en WordPress.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con categorías y etiquetas como mecanismos de clasificación.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con categorías y etiquetas como mecanismos de clasificación.',
         },
         {
           id: 19,
@@ -772,9 +700,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la diferencia semántica y estratégica entre páginas y entradas.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la diferencia semántica y estratégica entre páginas y entradas.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con la tipología de contenidos en WordPress.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con la tipología de contenidos en WordPress.',
         },
         {
           id: 20,
@@ -809,9 +737,9 @@ export default {
             },
           ],
           mensaje_correcto:
-            'Se evidencia un adecuado dominio de los conceptos relacionados con la usabilidad, la carga cognitiva y la jerarquía de los menús de navegación.',
+            'Demuestra un adecuado dominio de los conceptos relacionados con la usabilidad, la carga cognitiva y la jerarquía de los menús de navegación.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con las normas de acceso y usabilidad aplicadas a los menús.',
+            'Revise nuevamente los contenidos del componente formativo relacionados con las normas de acceso y usabilidad aplicadas a los menús.',
         },
       ],
       mensaje_final_aprobado: 'Ha superado la actividad.',

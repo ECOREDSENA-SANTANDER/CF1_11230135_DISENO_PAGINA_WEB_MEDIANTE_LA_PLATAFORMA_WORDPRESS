@@ -11,7 +11,7 @@
         .col-12.d-none.d-lg-block
           img(src='@/assets/curso/temas/t2/1.png')
       
-      p.mb-5(data-aos='fade-right') Una vez establecida la diferencia conceptual entre las variantes de la plataforma y comprendida la naturaleza dinámica de la gestión de contenidos, el proceso formativo avanza hacia la materialización del entorno de trabajo. La instalación de WordPress no debe abordarse como un simple trámite mecánico, sino como la primera decisión técnica orientada a determinar la estructura del sitio web con base en las necesidades del usuario. Dependiendo de los recursos económicos, el nivel de privacidad requerido durante el  desarrollo y los conocimientos técnicos previos,  se deberá seleccionar el método de  implementación más adecuada.
+      p.mb-5(data-aos='fade-right') Una vez establecida la diferencia conceptual entre las variantes de la plataforma y comprendida la naturaleza dinámica de la gestión de contenidos, el proceso formativo avanza hacia la materialización del entorno de trabajo. La instalación de WordPress no debe abordarse como un simple trámite mecánico, sino como la primera decisión técnica orientada a determinar la estructura del sitio web con base en las necesidades del usuario. Dependiendo de los recursos económicos, el nivel de privacidad requerido durante el  desarrollo y los conocimientos técnicos previos,  se deberá seleccionar el método de  implementación más adecuado.
       
       .row.justify-content-center.mb-5.align-items-center(data-aos='fade-right')
         .col-sm-12.col-lg-5.d-none.d-lg-block
@@ -42,7 +42,7 @@
           p.mb-3 En el ámbito profesional y empresarial, la contratación de un servicio de alojamiento web y un dominio propio constituye el estándar de la industria. Con el fin de facilitar el despliegue de aplicaciones, la mayoría de los proveedores de alojamiento modernos integran en sus paneles de control (como cPanel o Plesk) herramientas de instalación automática mediante #[i scripts], entre las que destacan Softaculous e Installatron.
           p.mb-0 Este método de instalación automática resulta altamente eficiente. Se selecciona el ícono de WordPress, se completa un formulario básico (nombre del sitio, usuario administrador, contraseña y correo electrónico) y el sistema ejecuta en segundo plano las operaciones necesarias: descarga los archivos más recientes, crea una base de datos, asigna los privilegios de usuario y vincula el archivo de configuración.
 
-      p.mb-5(data-aos='fade-right') Cuando se enfrenta el reto de entregar un proyecto final para un cliente real, por ejemplo: una tienda de artesanías locales, el tiempo se convierte en un factor crítico. El uso de un instalador automático permite configurar el entorno en pocos minutos, garantizando que los protocolos de seguridades iniciales y la conexión a la base de datos se establezcan correctamente. De este modo, la mayor parte del proceso formativo y de desarrollo se enfoca en aspectos que aportan valor, como el diseño de la interfaz y la arquitectura de la información, en coherencia con los objetivos de diagramación y accesibilidad del sitio.
+      p.mb-5(data-aos='fade-right') Cuando se enfrenta el reto de entregar un proyecto final para un cliente real, por ejemplo: una tienda de artesanías locales, el tiempo se convierte en un factor crítico. El uso de un instalador automático permite configurar el entorno en pocos minutos, garantizando que los protocolos iniciales de seguridad  y la conexión a la base de datos se establezcan correctamente. De este modo, la mayor parte del proceso formativo y de desarrollo se enfoca en aspectos que aportan valor, como el diseño de la interfaz y la arquitectura de la información, en coherencia con los objetivos de diagramación y accesibilidad del sitio.
 
 
 
@@ -58,7 +58,7 @@
         .col-sm-12.col-lg-1.d-none.d-lg-block
           img(src='@/assets/curso/temas/t2/5.svg')
         .col-sm-12.col-lg-11
-            p.mb-0 A pesar de la conveniencia de los instaladores automáticos, el conocimiento de la instalación manual, conocida históricamente en la comunidad de desarrolladores como “la instalación de cinco minutos”, constituye un pilar fundamental en la formación integral mediada por TIC. Aprender a instalar WordPress de forma manual permite desarrollar una comprensión profunda de la arquitectura cliente servidor y de la estructura interna del sistema de gestión de contenidos. 
+            p.mb-0 A pesar de la conveniencia de los instaladores automáticos, el conocimiento de la instalación manual, conocida históricamente en la comunidad de desarrolladores como “la instalación de cinco minutos”, constituye un pilar fundamental en la formación integral mediada por TIC. Aprender a instalar WordPress de forma manual permite desarrollar una comprensión profunda de la arquitectura cliente-servidor y de la estructura interna del sistema de gestión de contenidos. 
 
       p.mb-5(data-aos='fade-right') El proceso manual exige la interacción directa con los dos componentes esenciales de cualquier aplicación web dinámica: los archivos del sistema y la base de datos. Los pasos fundamentales incluyen: 
 
@@ -73,15 +73,15 @@
                 p.mb-0 Descargar el paquete oficial de archivos desde WordPress.org. 
             .row.mb-0(numero="2" titulo="Crear")
               .col-12
-                p.mb-0 Crear una base de datos vacía y un usuario con privilegios en el gestor de bases de datos del servidor, generalmente phpMyAdmin
+                p.mb-0 Crear una base de datos vacía y un usuario con los privilegios correspondientes, utilizando una herramienta de administración de bases de datos del servidor, como phpMyAdmin.
             .row.mb-0(numero="3" titulo="Modificar")
               .col-12
-                p.mb-0 Modificar el archivo de configuración principal (wp config sample.php a wp config.php), incorporando las credenciales correspondientes para establecer la conexión con la base de datos. 
+                p.mb-0 Modificar el archivo de configuración principal (wp-config-sample.php a wp-config.php), incorporando las credenciales correspondientes para establecer la conexión con la base de datos. 
             .row.mb-0(numero="4" titulo="Subir")
               .col-12
                 p.mb-0 Subir los archivos al servidor y ejecutar el proceso de instalación desde el navegador. 
 
-      p.mb-5(data-aos='fade-right') Dominar este proceso es comparable a comprender la mecánica básica de un automóvil antes de conducirlo. En caso de presentarse un error de conexión, como el mensaje “error al establecer una conexión con la base de datos”, quien ha realizado instalaciones manuales puede identificar con precisión el archivo implicado (wp config.php), verificar las credenciales y resolver el problema de manera eficiente, evidenciando competencias técnicas y capacidad de respuesta ante situaciones reales.
+      p.mb-5(data-aos='fade-right') Dominar este proceso es comparable a comprender la mecánica básica de un automóvil antes de conducirlo. En caso de presentarse un error de conexión, como el mensaje “error al establecer una conexión con la base de datos”, quien ha realizado instalaciones manuales puede identificar con precisión el archivo implicado (wp-config.php), verificar las credenciales y resolver el problema de manera eficiente, evidenciando competencias técnicas y capacidad de respuesta ante situaciones reales.
 
 
 

@@ -72,7 +72,7 @@
 
 
       .cajon.color-secundario.p-4(data-aos='fade-right')
-          .h5 Por ejemplo
+          .h5 Por ejemplo:
           p.mb-0 Un centro de formación del SENA crea un portal de noticias para su comunidad. Si el sitio fuera estático, publicar una nueva noticia implicaría editar la página de inicio, crear una nueva página para la noticia y actualizar los menús manualmente. Al ser un sitio dinámico en WordPress, el administrador redacta la noticia en un procesador de texto interno y presiona “publicar”. El sistema actualiza automáticamente la base de datos, coloca el titular en la página de inicio, genera la página del artículo completo y lo clasifica en la categoría Noticias Institucionales, optimizando el tiempo y reduciendo el margen de error humano.
 
 
@@ -85,7 +85,7 @@
       p.mb-5(data-aos='fade-right') Uno de los obstáculos cognitivos más frecuentes en las etapas iniciales del aprendizaje de esta plataforma es la confusión entre sus dos vertientes principales: WordPress.com y WordPress.org. Aclarar esta dicotomía resulta un paso imprescindible para poder determinar correctamente la estructura del sitio, ya que la elección de una u otra plataforma implica restricciones o posibilidades tecnológicas significativamente distintas.
         
       .titulo-sexto.color-acento-contenido(data-aos='fade-right')
-        p.mb-0  #[b Tabla 1.] Comparación entre WrodPress.org y WordPress.com
+        p.mb-0  #[b Tabla 1.] Comparación entre WordPress.org y WordPress.com
       .tabla-b.color-secundarioo.mb-5(data-aos='fade-right')
         table
           thead
@@ -125,7 +125,7 @@
             tr
               td.fw-bold Instalación de temas y #[i plugins]
               td Permite instalar cualquier tema o #[i plugin] de terceros, sin restricciones comerciales impuestas por la plataforma.
-              td En sus planes gratuitos o básicos no permite la instalación de #[i plugins] externos, lo que limita la ampliación de funcionalidades.
+              td En WordPress.com, únicamente el plan gratuito no permite la instalación de #[i plugins] externos. Los planes de pago sí ofrecen esta funcionalidad, lo que permite ampliar las funcionalidades del sitio web.
             tr
               td.fw-bold Escalabilidad del proyecto
               td Facilita el crecimiento y escalamiento del sitio web sin restricciones estructurales impuestas por el proveedor de la plataforma.

@@ -93,12 +93,12 @@ export default {
         subMenu: [
           {
             numero: '3.1',
-            titulo: '<i>Front End</i> y <i>Back End</i>',
+            titulo: '<i>Front end</i> y <i>back end</i>',
             hash: 't_3_1',
           },
           {
             numero: '3.2',
-            titulo: 'El escritorio principal (<i>Dashboard</i>)',
+            titulo: 'El escritorio principal (<i>dashboard</i>)',
             hash: 't_3_2',
           },
           {
@@ -207,7 +207,7 @@ export default {
     {
       termino: 'Base de datos',
       significado:
-        'sistema estructurado que recopila y almacena la información digital. En el contexto de este curso, WordPress utiliza sistemas relacionales como mysql para guardar cada texto, configuración y credencial de usuario ingresada en la plataforma.',
+        'sistema estructurado que recopila y almacena la información digital. En el contexto de este curso, WordPress utiliza sistemas relacionales como MySQL para guardar cada texto, configuración y credencial de usuario ingresada en la plataforma.',
     },
     {
       termino: 'Categoría',
@@ -217,7 +217,7 @@ export default {
     {
       termino: 'CMS (sistema de gestión de contenidos)',
       significado:
-        '<i>software</i> diseñado para permitir a usuarios técnicos y no técnicos crear, editar, organizar y publicar información digital en una página web sin necesidad de escribir código de programación manual desde cero',
+        '<i>software</i> diseñado para permitir a usuarios técnicos y no técnicos crear, editar, organizar y publicar información digital en una página web sin necesidad de escribir código de programación manual desde cero.',
     },
     {
       termino: 'Dominio',
@@ -252,7 +252,7 @@ export default {
     {
       termino: 'Página estática',
       significado:
-        'formato de publicación en WordPress utilizado para albergar información atemporal e institucional (como el portafolio de servicios o contacto). no utiliza categorías ni fechas visibles, y se estructura jerárquicamente (páginas principales y subpáginas).',
+        'formato de publicación en WordPress utilizado para albergar información atemporal e institucional (como el portafolio de servicios o contacto). No utiliza categorías ni fechas visibles, y se estructura jerárquicamente (páginas principales y subpáginas).',
     },
     {
       termino: '<i>Plugin</i>',
@@ -277,10 +277,10 @@ export default {
     {
       termino: 'Tema (<i>theme</i>)',
       significado:
-        'paquete de archivos de diseño, hojas de estilo (css) y plantillas que determinan de manera integral la apariencia visual, la disposición geométrica y la paleta de colores del <i>front end</i> en WordPress, sin alterar el contenido almacenado.',
+        'paquete de archivos de diseño, hojas de estilo (CSS) y plantillas que determinan de manera integral la apariencia visual, la disposición geométrica y la paleta de colores del <i>front end</i> en WordPress, sin alterar el contenido almacenado.',
     },
     {
-      termino: 'Url amigable',
+      termino: 'URL amigable',
       significado:
         'dirección web estructurada con palabras claras y descriptivas (generalmente el título del artículo) en lugar de códigos numéricos complejos, lo cual mejora sustancialmente la accesibilidad para el usuario y el posicionamiento en buscadores.',
     },

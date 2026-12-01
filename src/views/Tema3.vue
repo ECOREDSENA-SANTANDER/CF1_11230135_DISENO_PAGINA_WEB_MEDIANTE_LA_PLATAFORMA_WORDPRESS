@@ -45,7 +45,7 @@
           p.mb-0 El dominio del entorno de trabajo, la diagramación y las normativas de acceso proporciona al aprendiz una base sólida para desarrollar sitios web eficientes, inclusivos y profesionales. La práctica continua en la gestión de contenido, la estructuración visual y la aplicación de estándares de accesibilidad permite consolidar competencias técnicas y analíticas esenciales para cualquier proyecto digital.
         .col-sm-12.col-lg-5.d-none.d-lg-block
           img(src='@/assets/curso/temas/t3/4.png')
-      p.mb-5 Para complementar toda esta información se invita al aprendiz a visitar el siguiente pódcast que será de gran utilidad:
+      p.mb-5 Para complementar toda esta información se invita al aprendiz a consultar la transcripción del pódcast que será de gran utilidad:
 
       img.mb-0.d-none.d-lg-block(src='@/assets/curso/temas/t3/6.png')(data-aos='fade-right')
       .row.justify-content-center.g-0.bg-color-2.mb-5(data-aos='fade-right')
@@ -53,7 +53,7 @@
           .tarjeta.clr--pink.p-4.rounded-0.h-100
             .tarjeta.bg-white.p-4
               TarjetaAudio.color-primario.mb-4.p-4(
-              texto="Entorno de trabajo en WordPress"
+              texto="Pódcast: Entorno de trabajo en WordPress"
               :audio="require('@/assets/curso/temas/t3/podcast.mp3')"
           )
 
@@ -64,23 +64,23 @@
       //-----------------------------------------------------------------
       Separador
       #t_3_1.titulo-segundo.color-acento-botones(data-aos='fade-right')
-        h2 3.1 #[i Front End] y #[i Back End]
-      p.mb-5 En la arquitectura de sistemas informáticos y diseño web, se utilizan los términos #[i Front End] y #[i Back End] para delimitar la frontera entre lo que consume el usuario final y lo que controla el administrador.
+        h2 3.1 #[i Front end] y #[i back end]
+      p.mb-5 En la arquitectura de sistemas informáticos y diseño web, se utilizan los términos #[i Front end] y #[i back end] para delimitar la frontera entre lo que consume el usuario final y lo que controla el administrador.
       TabsC.color-acento-botones.mb-5(data-aos='fade-right')
-        .py-3.py-md-4(titulo="<i>Front End</i> (la fachada o interfaz pública)")
+        .py-3.py-md-4(titulo="<i>Front end</i> (la fachada o interfaz pública)")
           .row.justify-content-center.mb-0
             .col-sm-12.col-lg-4.d-none.d-lg-block
               img(src='@/assets/curso/temas/t3/7.svg')
             .col-sm-12.col-lg-6
-                p.mb-0 Es la parte del sitio web visible para cualquier visitante que ingresa la URL en su navegador. Es el resultado visual de la diagramación, donde operan los colores, las tipografías, la disposición de las columnas, las imágenes y los textos. Desde la perspectiva del Resultado de Aprendizaje 2, el #[i Front End] es el espacio donde se deben materializar las normas de accesibilidad, garantizando que el diseño sea responsivo, que los contrastes de color permitan una lectura cómoda y que la navegación sea intuitiva.
-        .py-3.py-md-4(titulo="<i>Back End</i> (la trastienda o panel de administración)")
+                p.mb-0 Es la parte del sitio web visible para cualquier visitante que ingresa la URL en su navegador. Es el resultado visual de la diagramación, donde operan los colores, las tipografías, la disposición de las columnas, las imágenes y los textos. Desde la perspectiva del resultado de aprendizaje 2, el #[i front end] es el espacio donde se deben materializar las normas de accesibilidad, garantizando que el diseño sea responsivo, que los contrastes de color permitan una lectura cómoda y que la navegación sea intuitiva.
+        .py-3.py-md-4(titulo="<i>Back end</i> (la trastienda o panel de administración)")
           .row.justify-content-center.mb-0
             .col-sm-12.col-lg-3.d-none.d-lg-block
               img(src='@/assets/curso/temas/t3/8.svg')
             .col-sm-12.col-lg-6
-                p.mb-0 Es el área de gestión privada, accesible únicamente mediante credenciales de seguridad. En WordPress, el #[i Back End] es el centro de mando donde se estructura la información, se redactan los contenidos, se instalan funcionalidades y se configura el comportamiento del sitio. Los visitantes regulares jamás interactúan con esta sección.
+                p.mb-0 Es el área de gestión privada, accesible únicamente mediante credenciales de seguridad. En WordPress, el #[i back end] es el centro de mando donde se estructura la información, se redactan los contenidos, se instalan funcionalidades y se configura el comportamiento del sitio. Los visitantes regulares jamás interactúan con esta sección.
 
-      p.mb-5(data-aos='fade-right') Pensemos en un restaurante de alta cocina. El #[i Front End] es el salón comedor: la decoración, la disposición de las mesas, el menú impreso y la presentación de los platos. Todo está diseñado para la experiencia del comensal. El #[i Back End], por su parte, es la cocina: un entorno cerrado al público, estructurado para la eficiencia, con zonas de preparación de alimentos (creación de páginas), almacenes de ingredientes (biblioteca de medios) y personal asignado a tareas específicas (usuarios y roles). Un buen administrador de WordPress debe saber organizar la cocina para que el salón comedor funcione a la perfección.
+      p.mb-5(data-aos='fade-right') Pensemos en un restaurante de alta cocina. El #[i front end] es el salón comedor: la decoración, la disposición de las mesas, el menú impreso y la presentación de los platos. Todo está diseñado para la experiencia del comensal. El #[i back end], por su parte, es la cocina: un entorno cerrado al público, estructurado para la eficiencia, con zonas de preparación de alimentos (creación de páginas), almacenes de ingredientes (biblioteca de medios) y personal asignado a tareas específicas (usuarios y roles). Un buen administrador de WordPress debe saber organizar la cocina para que el salón comedor funcione a la perfección.
 
 
       .row.justify-content-center.mb-5(data-aos='fade-right')
@@ -88,11 +88,11 @@
           img(src='@/assets/curso/temas/t3/9.png')
         .col-sm-12.col-lg-8.bg-color-2.p-4.mx-0
             img.w-cus-2.mb-3(src='@/assets/curso/temas/t3/10.svg')
-            p.mb-3 La relación entre #[i Front End] y #[i Back End] es dinámica y complementaria. Cada cambio realizado en el #[i Back End], ya sea en la estructura de menús, la incorporación de #[i plugins] o la actualización de contenido, se refleja inmediatamente en el #[i Front End], modificando la experiencia del usuario. Comprender esta interdependencia permite al aprendiz anticipar cómo cada decisión técnica impacta en la interfaz pública.
-            p.mb-0 Asimismo, dominar ambos entornos es fundamental para optimizar la accesibilidad y la usabilidad. Por ejemplo, configurar correctamente los roles de usuario y los permisos en el #[i Back End] asegura que solo personal autorizado pueda modificar contenido sensible, mientras que en el #[i Front End] se mantiene la coherencia visual y la navegación clara para el público general.
+            p.mb-3 La relación entre #[i front end] y #[i back end] es dinámica y complementaria. Cada cambio realizado en el #[i back end], ya sea en la estructura de menús, la incorporación de #[i plugins] o la actualización de contenido, se refleja inmediatamente en el #[i front end], modificando la experiencia del usuario. Comprender esta interdependencia permite al aprendiz anticipar cómo cada decisión técnica impacta en la interfaz pública.
+            p.mb-0 Asimismo, dominar ambos entornos es fundamental para optimizar la accesibilidad y la usabilidad. Por ejemplo, configurar correctamente los roles de usuario y los permisos en el #[i back end] asegura que solo personal autorizado pueda modificar contenido sensible, mientras que en el #[i front end] se mantiene la coherencia visual y la navegación clara para el público general.
 
 
-      p.mb-5(data-aos='fade-right') El aprendizaje integral de #[i Front End] y #[i Back End] también fomenta habilidades analíticas y de resolución de problemas. Cuando un sitio presenta errores de visualización o mal funcionamiento, el aprendiz puede identificar si la causa proviene de la estructura del contenido, la configuración de #[i plugins] o la interacción entre los elementos del #[i Back End] y del #[i Front End], desarrollando competencias críticas para la gestión profesional de plataformas web.
+      p.mb-5(data-aos='fade-right') El aprendizaje integral de #[i front end] y #[i back end] también fomenta habilidades analíticas y de resolución de problemas. Cuando un sitio presenta errores de visualización o mal funcionamiento, el aprendiz puede identificar si la causa proviene de la estructura del contenido, la configuración de #[i plugins] o la interacción entre los elementos del #[i back end] y del #[i front end], desarrollando competencias críticas para la gestión profesional de plataformas web.
 
       
 
@@ -113,7 +113,7 @@
       //-----------------------------------------------------------------
       Separador
       #t_3_2.titulo-segundo.color-acento-contenido(data-aos='fade-right')
-        h2 3.2 El escritorio principal (#[i Dashboard])
+        h2 3.2 El escritorio principal (#[i dashboard])
       
       .bg-full-width.bg-color-1.mb-5(data-aos='fade-right')
         .px-4.px-md-5
@@ -121,7 +121,7 @@
             .col-sm-12.col-lg-1.d-none.d-lg-block
               img(src='@/assets/curso/temas/t3/11.svg')
             .col-sm-12.col-lg-11
-                p.mb-0 Al ingresar las credenciales correctas en la ruta de acceso al #[i Back End] (generalmente misitio.com/wp-admin), el usuario aterriza inmediatamente en el escritorio principal, también conocido como #[i Dashboard]. Este espacio funciona como un panel de control gerencial que ofrece una vista panorámica del estado de salud y la actividad reciente del sitio web.
+                p.mb-0 Al ingresar las credenciales correctas en la ruta de acceso al #[i back end] (generalmente misitio.com/wp-admin), el usuario aterriza inmediatamente en el escritorio principal, también conocido como #[i dashboard]. Este espacio funciona como un panel de control gerencial que ofrece una vista panorámica del estado de salud y la actividad reciente del sitio web.
 
       p.mb-5(data-aos='fade-right') El Escritorio está compuesto por bloques modulares denominados #[i widgets], los cuales pueden ser reorganizados, minimizados o desactivados según las preferencias del administrador. Entre los módulos informativos más relevantes se encuentran:
 
@@ -163,10 +163,10 @@
             .col-sm-12.col-lg-2.d-none.d-lg-block
               img(src='@/assets/curso/temas/t3/16.svg')
             .col-sm-12.col-lg-10
-                p.mb-0 Además, el #[i Dashboard] ofrece accesos directos a funciones esenciales del sitio, como la creación de nuevas entradas o páginas, la gestión de menús y la instalación de extensiones. Estos accesos permiten al aprendiz navegar con eficiencia, evitando la pérdida de tiempo en la búsqueda de opciones dentro del #[i Back End].
+                p.mb-0 Además, el #[i dashboard] ofrece accesos directos a funciones esenciales del sitio, como la creación de nuevas entradas o páginas, la gestión de menús y la instalación de extensiones. Estos accesos permiten al aprendiz navegar con eficiencia, evitando la pérdida de tiempo en la búsqueda de opciones dentro del #[i back end].
           p.mb-3 La personalización del escritorio contribuye al aprendizaje autónomo. Al reorganizar los #[i widgets] según sus prioridades, el aprendiz desarrolla una comprensión intuitiva de la estructura y el flujo de trabajo del sitio, fortaleciendo la planificación de contenidos y la administración de recursos digitales.
           .bg-color-1.p-4
-            p.mb-0 El uso constante del #[i Dashboard] también promueve la capacidad de monitorear indicadores de desempeño del sitio web. Al analizar estadísticas de publicaciones, comentarios y actualizaciones pendientes, el aprendiz adquiere habilidades en gestión de proyectos digitales, mantenimiento preventivo y toma de decisiones informadas sobre la arquitectura y presentación del contenido.
+            p.mb-0 El uso constante del #[i dashboard] también promueve la capacidad de monitorear indicadores de desempeño del sitio web. Al analizar estadísticas de publicaciones, comentarios y actualizaciones pendientes, el aprendiz adquiere habilidades en gestión de proyectos digitales, mantenimiento preventivo y toma de decisiones informadas sobre la arquitectura y presentación del contenido.
 
 
 
@@ -189,10 +189,10 @@
             .col-sm-12.col-lg-2.d-none.d-lg-block
               img(src='@/assets/curso/temas/t3/18.svg')
             .col-sm-12.col-lg-10
-                p.mb-0 Ubicada en la franja superior de la pantalla, la barra de herramientas es un elemento persistente que acompaña al administrador mientras se encuentra logueado, tanto en el #[i Back End] como al navegar por el #[i Front End] del sitio. Su propósito es funcionar como un acceso rápido hacia las acciones más frecuentes.
+                p.mb-0 Ubicada en la franja superior de la pantalla, la barra de herramientas es un elemento persistente que acompaña al administrador mientras se encuentra logueado, tanto en el #[i back end] como al navegar por el #[i Front end] del sitio. Su propósito es funcionar como un acceso rápido hacia las acciones más frecuentes.
           p.mb-0 Desde esta barra, el usuario puede añadir rápidamente una nueva entrada, subir un archivo multimedia, crear una página, gestionar los perfiles de usuario o alternar entre la vista de administración y la vista pública del sitio. La comprensión pedagógica de este elemento radica en la eficiencia, ya que su uso recurrente reduce significativamente el número de clics necesarios para ejecutar tareas cotidianas, optimizando el tiempo del profesional encargado del mantenimiento del sitio web.
 
-      p.mb-5(data-aos='fade-right') Adicionalmente, la barra de herramientas superior proporciona notificaciones importantes, como actualizaciones pendientes de WordPress, temas o módulos, así como alertas sobre comentarios nuevos o solicitudes de moderación. Esto permite al administrador mantenerse al tanto del estado del sitio sin necesidad de revisar múltiples secciones del #[i Back End].
+      p.mb-5(data-aos='fade-right') Adicionalmente, la barra de herramientas superior proporciona notificaciones importantes, como actualizaciones pendientes de WordPress, temas o módulos, así como alertas sobre comentarios nuevos o solicitudes de moderación. Esto permite al administrador mantenerse al tanto del estado del sitio sin necesidad de revisar múltiples secciones del #[i back end].
 
       .row.justify-content-center.mb-5(data-aos='fade-right')
         .col-sm-12.col-lg-5.d-none.d-lg-block
@@ -352,7 +352,7 @@
                 p.mb-0 En esta sección se toma una decisión arquitectónica clave: ¿la página de inicio mostrará las últimas entradas del #[i blog] (dinámica) o una página estática diseñada a medida? Para un sitio web corporativo o un portafolio profesional, la recomendación es usar una página estática como carta de presentación, relegando las noticias a una sección interna.
             .row(titulo="Ajustes de enlaces permanentes (<i>permalinks</i>)")
               .col-12
-                p.mb-0 Esta configuración técnica es una de las más importantes para la accesibilidad y el posicionamiento en buscadores (SEO). Por defecto, WordPress puede generar URLs poco amigables, con números de base de datos (por ejemplo, misitio.com/?p=123). El administrador debe modificar esta estructura a “Nombre de la entrada” (misitio.com/cursos-sena). Esto asegura que las URLs sean legibles para los usuarios y fácilmente indexables por los motores de búsqueda, cumpliendo con las normas de acceso y usabilidad requeridas.
+                p.mb-0 Esta configuración técnica es una de las más importantes para la accesibilidad y el posicionamiento en buscadores (SEO). Por defecto, WordPress puede generar URL poco amigables, con números de base de datos (por ejemplo, misitio.com/?p=123). El administrador debe modificar esta estructura a “Nombre de la entrada” (misitio.com/cursos-sena). Esto asegura que las URL sean legibles para los usuarios y fácilmente indexables por los motores de búsqueda, cumpliendo con las normas de acceso y usabilidad requeridas.
         .col-sm-12.col-lg-4.d-none.d-lg-block
           img(src='@/assets/curso/temas/t3/32.png')
 

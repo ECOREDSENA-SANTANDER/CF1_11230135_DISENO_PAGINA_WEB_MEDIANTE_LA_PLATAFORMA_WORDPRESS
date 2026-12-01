@@ -12,7 +12,7 @@
           :style="{'background-image': `url(${require('@/assets/curso/temas/t4/1.png')})`}"
         )
         .bloque-texto-g__texto.p-4.d-flex.flex-column
-          p.mb-0 La configuración técnica inicial del sistema carece de valor si no se fundamenta en una sólida Arquitectura de la Información (AI). Esta disciplina, esencial en el diseño web contemporáneo, se encarga de organizar, estructurar y etiquetar los contenidos de manera lógica y comprensible. 
+          p.mb-0 La configuración técnica inicial del sistema carece de valor si no se fundamenta en una sólida arquitectura de la información (AI). Esta disciplina, esencial en el diseño web contemporáneo, se encarga de organizar, estructurar y etiquetar los contenidos de manera lógica y comprensible. 
       
       p.mb-5(data-aos='fade-right') El entorno mediado por TIC exige que el profesional no solo sepa redactar un texto, sino que comprenda cómo ese texto se interconecta con el resto del ecosistema digital. Si el contenido es la “sangre” del sitio web, la arquitectura funcional compuesta por categorías, etiquetas, páginas estáticas y menús conforma el “sistema circulatorio”. Un diseño deficiente en esta etapa resulta en sitios web laberínticos, altas tasas de rebote y un pobre posicionamiento en los motores de búsqueda. A continuación, se desglosan los elementos estructurales nativos de WordPress que permiten organizar la información de manera profesional y accesible.
       
@@ -107,7 +107,7 @@
         .col-sm-12.col-lg-4.d-none.d-lg-block.mx-0.px-0
           img(src='@/assets/curso/temas/t4/11.svg')
         .col-sm-12.col-lg-8.bg-color-2.p-4.mx-0
-            p.mb-3.mg-cus-5 Ejemplo en contexto de formación profesional: un artículo titulado “cómo registrar una empresa de tecnología en Colombia” puede pertenecer a la categoría “Legalidad”. Sin embargo, puede incluir etiquetas como “#[i software]”, “Cámara de comercio” y “Emprendimiento digital”. Si un usuario selecciona la etiqueta “#[i software]”, el sistema mostrará este contenido junto con otros relacionados, aunque pertenezcan a diferentes categorías.
+            p.mb-3.mg-cus-5 Ejemplo en contexto de formación profesional: un artículo titulado “Cómo registrar una empresa de tecnología en Colombia” puede pertenecer a la categoría “Legalidad”. Sin embargo, puede incluir etiquetas como “#[i software]”, “Cámara de comercio” y “Emprendimiento digital”. Si un usuario selecciona la etiqueta “#[i software]”, el sistema mostrará este contenido junto con otros relacionados, aunque pertenezcan a diferentes categorías.
             p.mb-0 De esta manera, las etiquetas permiten crear conexiones entre contenidos y facilitar rutas de navegación más dinámicas, contribuyendo a una mejor organización de la información y a una experiencia de usuario más clara y eficiente.
 
 
